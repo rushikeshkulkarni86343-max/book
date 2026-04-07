@@ -1,0 +1,101 @@
+<html>
+<head>
+    <title>Book Selling Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 20px;
+        }
+
+        .book {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+        }
+
+        .book img {
+            width: 150px;
+            height: 200px;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Online Book Store</h1>
+        <p>Buy your favorite books here</p>
+    </header>
+
+    <div class="container">
+        <div class="book">
+            <img src="c.png" alt="Book 1">
+            <h2>C Programming</h2>
+            <p>Learn C programming from basics to advanced.</p>
+            <p class="price">₹299</p>
+            <a href="buy3.html">
+            <button>Buy Now</button>
+            </a>
+        </div>
+
+        <div class="book">
+            <img src="html.png" alt="Book 2">
+            <h2>HTML & CSS</h2>
+            <p>Complete guide to web development.</p>
+            <p class="price">₹399</p>
+            <a href="buy3.html">
+            <button>Buy Now</button>
+        </a>
+        </div>
+
+        <div class="book">
+            <img src="java.png" alt="Book 3">
+            <h2>Java Programming</h2>
+            <p>Master Java with easy examples.</p>
+            <p class="price">₹499</p>
+            <a href="buy3.html">
+            <button>Buy Now</button>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
